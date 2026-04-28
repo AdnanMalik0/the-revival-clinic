@@ -368,6 +368,40 @@ p {
   color: #ffffff;
 }
 
+.button-review {
+  flex-direction: column;
+  gap: 0.12rem;
+  min-height: 0;
+  padding: 0.56rem 0.92rem 0.5rem;
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(243, 216, 191, 0.42);
+  color: #ffffff;
+}
+
+.button-review-label {
+  white-space: nowrap;
+  line-height: 1.1;
+  font-size: 0.94rem;
+}
+
+.button-review-stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.08rem;
+  color: #f3d8bf;
+  font-size: 0.64rem;
+  line-height: 1;
+}
+
+.hero-promo-card .hero-actions {
+  gap: 0.7rem;
+}
+
+.button-review-stars span {
+  display: inline-block;
+  transform: translateY(-0.02em);
+}
+
 /* ── Sections ────────────────────────────────────────────── */
 
 .section {
