@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 960">
+  <rect width="900" height="960" rx="42" fill="#ffffff"/>
+  <text x="450" y="124" text-anchor="middle" fill="#1f1b18" font-family="Arial, sans-serif" font-size="72" font-weight="700">Hijaamah Under the Chin</text>
+  <text x="450" y="194" text-anchor="middle" fill="#4b4038" font-family="Arial, sans-serif" font-size="44">Reference shared in the clinic material</text>
+  <text x="450" y="334" text-anchor="middle" fill="#3c312a" font-family="Arial, sans-serif" font-size="38">Good for toothaches, facial pain,</text>
+  <text x="450" y="392" text-anchor="middle" fill="#3c312a" font-family="Arial, sans-serif" font-size="38">sore throat, and ailments of the</text>
+  <text x="450" y="450" text-anchor="middle" fill="#3c312a" font-family="Arial, sans-serif" font-size="38">head and jaw pain.</text>
+  <path d="M270 648c38-72 114-122 196-122 90 0 170 61 204 144" fill="none" stroke="#111111" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="456" cy="654" r="42" fill="#50c6d2"/>
+  <text x="456" y="668" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="28" font-weight="700">60</text>
+</svg>

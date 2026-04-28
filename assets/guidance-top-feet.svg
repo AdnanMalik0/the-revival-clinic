@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 960">
+  <rect width="900" height="960" rx="42" fill="#ffffff"/>
+  <text x="450" y="124" text-anchor="middle" fill="#1f1b18" font-family="Arial, sans-serif" font-size="74" font-weight="700">Hijaamah on the Top of the Feet</text>
+  <text x="450" y="214" text-anchor="middle" fill="#3c312a" font-family="Arial, sans-serif" font-size="38">Shared as beneficial for ailments of the thighs</text>
+  <text x="450" y="272" text-anchor="middle" fill="#3c312a" font-family="Arial, sans-serif" font-size="38">and shins, as well as related issues noted</text>
+  <text x="450" y="330" text-anchor="middle" fill="#3c312a" font-family="Arial, sans-serif" font-size="38">in the clinic material.</text>
+  <path d="M310 560c-12 78-10 155 6 234" fill="none" stroke="#111111" stroke-width="12" stroke-linecap="round"/>
+  <path d="M402 560c12 78 10 155-6 234" fill="none" stroke="#111111" stroke-width="12" stroke-linecap="round"/>
+  <path d="M494 560c-12 78-10 155 6 234" fill="none" stroke="#111111" stroke-width="12" stroke-linecap="round"/>
+  <path d="M586 560c12 78 10 155-6 234" fill="none" stroke="#111111" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="346" cy="666" r="18" fill="#63d2dc"/>
+  <circle cx="374" cy="760" r="18" fill="#63d2dc"/>
+  <circle cx="526" cy="666" r="18" fill="#63d2dc"/>
+  <circle cx="498" cy="760" r="18" fill="#63d2dc"/>
+  <circle cx="458" cy="818" r="18" fill="#63d2dc"/>
+  <text x="562" y="676" fill="#8c3e31" font-family="Arial, sans-serif" font-size="44" font-weight="700">100</text>
+  <text x="562" y="770" fill="#8c3e31" font-family="Arial, sans-serif" font-size="44" font-weight="700">101</text>
+  <text x="392" y="868" fill="#8c3e31" font-family="Arial, sans-serif" font-size="44" font-weight="700">102</text>
+</svg>

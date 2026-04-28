@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 960">
+  <rect width="900" height="960" rx="42" fill="#f6f2eb"/>
+  <circle cx="450" cy="420" r="330" fill="#ffffff" stroke="#e1d6c8" stroke-width="6"/>
+  <path d="M450 168c24 0 44 20 44 44 0 17-10 31-22 42v36h34v8H394v-8h34v-36c-12-11-22-25-22-42 0-24 20-44 44-44Zm-18 160h36v20h-36Z" fill="#6a3f2b"/>
+  <text x="450" y="420" text-anchor="middle" fill="#5a251d" font-family="Arial, sans-serif" font-size="86" font-weight="700">Did You Know?</text>
+  <text x="450" y="520" text-anchor="middle" fill="#6b4f40" font-family="Arial, sans-serif" font-size="34">Cupping is highlighted on the</text>
+  <text x="450" y="580" text-anchor="middle" fill="#6b4f40" font-family="Arial, sans-serif" font-size="46" font-weight="700">17th, 19th and 21st</text>
+  <text x="450" y="640" text-anchor="middle" fill="#6b4f40" font-family="Arial, sans-serif" font-size="34">of the Hijri / lunar month.</text>
+  <text x="450" y="738" text-anchor="middle" fill="#6b4f40" font-family="Arial, sans-serif" font-size="26">Shared in the clinic material</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 960">
+  <rect width="900" height="960" rx="42" fill="#123f6b"/>
+  <circle cx="450" cy="86" r="22" fill="#f0c65d"/>
+  <text x="450" y="185" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="94" font-weight="700">DID YOU KNOW?</text>
+  <text x="450" y="360" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="46" letter-spacing="8">The Prophet said:</text>
+  <text x="450" y="465" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="62">"Indeed, the best of remedies</text>
+  <text x="450" y="550" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="62">you have, is Hijaamah</text>
+  <text x="450" y="635" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="62">(Cupping)."</text>
+  <text x="450" y="780" text-anchor="middle" fill="#d9e5f0" font-family="Arial, sans-serif" font-size="42">[Saheeh Al-Bukhaaree (5371)]</text>
+</svg>

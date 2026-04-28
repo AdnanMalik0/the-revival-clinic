@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">The Revival Clinic logo</title>
+  <desc id="desc">Circular brand mark with a stylized cupping vessel and revival spark.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#a97655"/>
+      <stop offset="100%" stop-color="#603b24"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="34%" r="62%">
+      <stop offset="0%" stop-color="#fff4df" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#f0dcc0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <circle cx="48" cy="48" r="46" fill="url(#bg)"/>
+  <circle cx="48" cy="48" r="39.5" fill="none" stroke="#f4dfc2" stroke-opacity="0.55" stroke-width="1.6"/>
+  <circle cx="48" cy="48" r="28" fill="url(#glow)" opacity="0.4"/>
+
+  <path
+    d="M44 17c0-2.2 1.8-4 4-4s4 1.8 4 4v8h3.5c2.5 0 4.5 2 4.5 4.5S58 34 55.5 34H40.5C38 34 36 32 36 29.5s2-4.5 4.5-4.5H44v-8Z"
+    fill="#fbf1e1"
+  />
+  <path
+    d="M28 42c0-10.5 8.8-18 20-18s20 7.5 20 18c0 11.4-8.6 19.5-20 19.5S28 53.4 28 42Z"
+    fill="#fbf1e1"
+  />
+  <path
+    d="M36 43.5c0-6.1 5.3-10.5 12-10.5s12 4.4 12 10.5"
+    fill="none"
+    stroke="#c99874"
+    stroke-linecap="round"
+    stroke-width="3"
+  />
+  <path
+    d="M34 68c4.2 3.4 8.9 5.1 14 5.1S57.8 71.4 62 68"
+    fill="none"
+    stroke="#fbf1e1"
+    stroke-linecap="round"
+    stroke-width="4.4"
+  />
+  <path
+    d="M51.4 26.3c5.8-1.2 9.2-6 9.8-11.5-5.8 0.6-10.4 4.1-11.5 9.9 0 0.9 0.8 1.7 1.7 1.6Z"
+    fill="#f6d29c"
+  />
+</svg>
